@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - Seminars</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu ☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="seminars.html" class="active-link">Seminars</a></li>
+        <li><a href="tracker.html">Credit Tracker</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li id="mobileUserBox" class="mobile-user"></li>
+      </ul>
+      <div id="userBox" class="nav-right"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <span class="small-text">Campus Schedule</span>
+      <h1>Seminars &amp; Workshops</h1>
+      <p class="lead-text">Filter CADT IDT &amp; IDRI sessions by track or status, view posters and agendas, and check in for credit.</p>
+    </section>
+
+    <section class="search-bar">
+      <div class="search-inputs">
+        <label for="searchInput" class="muted-text">Search</label>
+        <input id="searchInput" class="input-field" type="search" placeholder="Search ACET, NextG, Smart, Japanese IT...">
+        <label for="trackFilter" class="muted-text">Track</label>
+        <select id="trackFilter">
+          <option value="all">All Tracks</option>
+          <option value="Research &amp; AI">Research &amp; AI</option>
+          <option value="Career &amp; Industry">Career &amp; Industry</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+        </select>
+      </div>
+      <div class="tabs">
+        <button type="button" class="tab-btn status-tab active-tab" data-status="all">All</button>
+        <button type="button" class="tab-btn status-tab" data-status="upcoming">Upcoming</button>
+        <button type="button" class="tab-btn status-tab" data-status="past">Past</button>
+      </div>
+    </section>
+
+    <section>
+      <div id="seminarList" class="card-grid"></div>
+    </section>
+  </main>
+
+  <div id="seminarPopup" class="popup">
+    <div class="popup-box">
+      <div class="popup-top">
+        <span class="small-text">Seminar Details</span>
+        <button id="closePopup" type="button" class="btn btn-white btn-small">Close ✕</button>
+      </div>
+      <div id="popupBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/seminars.js"></script>
+</body>
+</html>

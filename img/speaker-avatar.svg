@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="avatar-title">
+  <title id="avatar-title">Speaker Portrait</title>
+  <rect width="120" height="120" rx="60" fill="#dbeafe"/>
+  <circle cx="60" cy="46" r="21" fill="#0f2a4a"/>
+  <path d="M24 108c4-22 20-32 36-32s32 10 36 32" fill="#2563eb"/>
+  <circle cx="94" cy="92" r="14" fill="#f59e0b"/>
+  <path d="M89 92l4 4 7-8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

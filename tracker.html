@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - Credit Tracker</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu ☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="seminars.html">Seminars</a></li>
+        <li><a href="tracker.html" class="active-link">Credit Tracker</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li id="mobileUserBox" class="mobile-user"></li>
+      </ul>
+      <div id="userBox" class="nav-right"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <span class="small-text">Credit Progress</span>
+      <h1>My Credit Tracker</h1>
+      <p class="lead-text">Track checked-in CADT seminars, average score, and how many seminars per week you need.</p>
+    </section>
+
+    <section class="two-col">
+      <article id="progressCard" class="card"></article>
+
+      <article class="card no-print">
+        <h2>Credit Pace Calculator</h2>
+        <div class="form-group">
+          <label>Required Credit Hours (Set by Teacher)</label>
+          <div id="requiredHoursText" class="read-only-box">15 hrs</div>
+        </div>
+        <div class="form-group">
+          <label for="weeksInput">Weeks Left in Term</label>
+          <input id="weeksInput" class="input-field small-input" type="number" min="1" max="30" value="6">
+        </div>
+        <p id="paceText" class="muted-text"></p>
+        <div class="btn-row">
+          <button id="printBtn" type="button" class="btn btn-white btn-small">Print Credit Summary</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="tabs no-print gap-bottom">
+        <button type="button" class="tab-btn tracker-tab active-tab" data-target="attendedPanel">Attended History</button>
+        <button type="button" class="tab-btn tracker-tab" data-target="savedPanel">Upcoming Bookmarks</button>
+      </div>
+
+      <div id="attendedPanel" class="tab-content show">
+        <h2 class="gap-bottom">Attended Seminars</h2>
+        <div id="attendedList"></div>
+      </div>
+
+      <div id="savedPanel" class="tab-content">
+        <h2 class="gap-bottom">Upcoming Bookmarks (Going)</h2>
+        <div id="savedList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/tracker.js"></script>
+</body>
+</html>

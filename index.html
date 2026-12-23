@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - Home</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu ☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html" class="active-link">Home</a></li>
+        <li><a href="seminars.html">Seminars</a></li>
+        <li><a href="tracker.html">Credit Tracker</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li id="mobileUserBox" class="mobile-user"></li>
+      </ul>
+      <div id="userBox" class="nav-right"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div>
+          <span class="small-text">CADT Student Portal</span>
+          <h1>All your CADT seminars, in one place.</h1>
+          <p class="lead-text">
+            See what's coming up on campus, check in with seminar QR codes, track your required hours,
+            and grab speaker slides whenever you need them.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-orange" href="seminars.html">Browse Seminars</a>
+            <a class="btn btn-white" href="tracker.html">Credit Tracker</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong id="heroHours">15 hrs</strong>
+            <span>Required before graduation</span>
+          </div>
+          <div class="stat-item">
+            <strong>Upcoming &amp; Past</strong>
+            <span>IDT &amp; IDRI sessions</span>
+          </div>
+          <div class="stat-item">
+            <strong>Slides &amp; Contacts</strong>
+            <span>Shared after each talk</span>
+          </div>
+        </div>
+      </div>
+
+      <aside id="homeProgress" class="hero-box"></aside>
+    </section>
+
+    <section class="section">
+      <div class="section-top">
+        <div>
+          <span class="small-text">Featured Event</span>
+          <h2>Coming Up Next</h2>
+        </div>
+        <a class="btn btn-white btn-small" href="seminars.html">See Full Schedule →</a>
+      </div>
+      <article class="featured-card">
+        <div class="featured-img">
+          <img src="img/poster-acet-2026.jpg" alt="ACET 2026 official poster">
+        </div>
+        <div class="featured-info">
+          <div class="tags">
+            <span class="tag tag-dark">Flagship Event</span>
+            <span class="tag tag-orange">CADT IDRI</span>
+            <span class="tag tag-green">+4h Credit</span>
+          </div>
+          <h2>ACET 2026: Connecting ASEAN Researchers for Digital Research</h2>
+          <p class="muted-text">Nov 12–13, 2026 · Innovation Center, CADT</p>
+          <p>Flagship ASEAN conference exploring breakthroughs in digital technologies and commercializing research across the region.</p>
+          <ul class="agenda-list">
+            <li>ASEAN digital research keynotes &amp; paper tracks</li>
+            <li>Bridging campus research with real-world industry commercialization</li>
+            <li>Networking with regional researchers at CADT Innovation Center</li>
+          </ul>
+          <div class="btn-row gap-top">
+            <a class="btn btn-orange" href="https://forms.cloud.microsoft/r/JaTSf8Nggy" target="_blank">Official Registration ↗</a>
+            <a class="btn btn-white" href="seminars.html">View All Seminars</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-top">
+        <div>
+          <span class="small-text">Campus Schedule</span>
+          <h2>Recent &amp; Upcoming Talks</h2>
+        </div>
+        <a class="btn btn-white btn-small" href="seminars.html">Filter &amp; Log Hours →</a>
+      </div>
+      <div class="card-grid">
+        <article class="card seminar-card">
+          <div class="card-img">
+            <img src="img/poster-ai-native-se.jpg" alt="AI-Native Software Engineering Seminar poster">
+            <span class="hours-tag">+2h</span>
+          </div>
+          <div class="card-body">
+            <div class="tags">
+              <span class="tag tag-orange">CADT IDT · Career Centre</span>
+              <span class="tag">On-Campus</span>
+            </div>
+            <h3>AI-Native Software Engineering Seminar: Human Think, AI Build</h3>
+            <p class="muted-text">Dec 9, 2026 · 9:00 AM – 11:00 AM</p>
+            <div class="card-bottom">
+              <div class="speaker-row">
+                <img class="speaker-img" src="img/speaker-avatar.svg" alt="Ms. Soria Phorn avatar">
+                <span>Ms. Soria Phorn</span>
+              </div>
+              <a class="btn btn-white btn-small" href="seminars.html">Inspect</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card seminar-card">
+          <div class="card-img">
+            <img src="img/poster-cybersecurity-2026.jpg" alt="Cybersecurity Landscape 2026 seminar poster">
+            <span class="hours-tag">+2h</span>
+          </div>
+          <div class="card-body">
+            <div class="tags">
+              <span class="tag tag-orange">CADT IDT · Career Centre</span>
+              <span class="tag">On-Campus</span>
+            </div>
+            <h3>Cybersecurity Landscape 2026 – From the Attackers</h3>
+            <p class="muted-text">Dec 2, 2026 · 9:30 AM – 11:30 AM</p>
+            <div class="card-bottom">
+              <div class="speaker-row">
+                <img class="speaker-img" src="img/speaker-noel-lee.jpg" alt="Mr. Noel Lee portrait">
+                <span>Mr. Noel Lee</span>
+              </div>
+              <a class="btn btn-white btn-small" href="seminars.html">Inspect</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card seminar-card">
+          <div class="card-img">
+            <img src="img/poster-smart-youth.jpg" alt="Smart Youth Program poster">
+            <span class="hours-tag">+2.5h</span>
+          </div>
+          <div class="card-body">
+            <div class="tags">
+              <span class="tag tag-orange">CADT IDT × Smart 5G</span>
+              <span class="tag">On-Campus</span>
+            </div>
+            <h3>Smart Youth Program: Digital Resilience &amp; Talent Development</h3>
+            <p class="muted-text">Oct 28, 2026 · 1:00 PM – 3:30 PM</p>
+            <div class="card-bottom">
+              <div class="speaker-row">
+                <img class="speaker-img" src="img/speaker-avatar.svg" alt="Smart Youth Program Team avatar">
+                <span>Smart Youth Program Team</span>
+              </div>
+              <a class="btn btn-white btn-small" href="seminars.html">Inspect</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

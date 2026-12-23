@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - Sign In</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="login.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <span class="small-text">Campus Access</span>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="login-wrap">
+      <article class="card">
+        <span class="small-text">Portal Sign In</span>
+        <h1>Sign in to CADT Seminar Hub</h1>
+        <p class="muted-text">Use a student or teacher account below to sign in.</p>
+
+        <div id="loginMsg"></div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input id="username" class="input-field" type="text" placeholder="student or teacher">
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input id="password" class="input-field" type="password" placeholder="Enter password">
+          </div>
+
+          <button type="submit" class="btn btn-orange full-width">Sign In</button>
+        </form>
+      </article>
+
+      <aside class="demo-box">
+        <span class="small-text">Demo Accounts</span>
+        <div class="demo-row">
+          <div>
+            <strong>Student Portal</strong>
+            <div class="muted-text">student / student123</div>
+          </div>
+          <button id="fillStudent" type="button" class="btn btn-white btn-small">Use Student</button>
+        </div>
+        <div class="demo-row">
+          <div>
+            <strong>Teacher &amp; Speaker Portal</strong>
+            <div class="muted-text">teacher / teacher123</div>
+          </div>
+          <button id="fillTeacher" type="button" class="btn btn-white btn-small">Use Teacher</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

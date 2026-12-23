@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - Teacher Portal</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="teacher-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="teacher-portal.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu ☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="teacher-portal.html" class="active-link">Teacher Portal</a></li>
+        <li><a href="seminars.html">Preview Seminars</a></li>
+        <li id="mobileUserBox" class="mobile-user"></li>
+      </ul>
+      <div id="userBox" class="nav-right"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <span class="small-text">Teacher &amp; Speaker Portal</span>
+      <h1>Publish Seminars &amp; Materials</h1>
+      <p class="lead-text">Add upcoming campus seminars or share slides and speaker contacts straight to the student portal.</p>
+    </section>
+
+    <section class="two-col">
+      <article class="card">
+        <div class="tabs gap-bottom">
+          <button type="button" class="tab-btn portal-tab active-tab" data-target="seminarFormTab">Post New Seminar</button>
+          <button type="button" class="tab-btn portal-tab" data-target="resourceFormTab">Share Resource</button>
+        </div>
+
+        <div id="seminarFormTab" class="tab-content show">
+          <h2 class="gap-bottom">Post Upcoming Seminar</h2>
+          <div id="seminarMsg"></div>
+          <form id="seminarForm">
+            <div class="form-group">
+              <label for="semTitle">Seminar Title</label>
+              <input id="semTitle" class="input-field" type="text" placeholder="e.g. Intro to Cloud Deployment">
+              <span id="errSemTitle" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semDate">Date</label>
+              <input id="semDate" class="input-field" type="text" placeholder="e.g. Dec 28, 2026">
+              <span id="errSemDate" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semTime">Time</label>
+              <input id="semTime" class="input-field" type="text" placeholder="e.g. 2:00 PM – 4:00 PM">
+              <span id="errSemTime" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semRoom">Venue or Online Link</label>
+              <input id="semRoom" class="input-field" type="text" placeholder="e.g. CADT Innovation Hall A">
+              <span id="errSemRoom" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semHours">Credit Hours</label>
+              <input id="semHours" class="input-field" type="number" step="0.5" min="0.5" max="12" value="2">
+              <span id="errSemHours" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semTrack">Track</label>
+              <select id="semTrack">
+                <option value="">-- Choose a track --</option>
+                <option value="Research &amp; AI">Research &amp; AI</option>
+                <option value="Career &amp; Industry">Career &amp; Industry</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+              </select>
+              <span id="errSemTrack" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semOrganizer">Organizer</label>
+              <input id="semOrganizer" class="input-field" type="text" placeholder="e.g. CADT IDT">
+              <span id="errSemOrganizer" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="semActivity">Post-Seminar Activity (50% of Score)</label>
+              <select id="semActivity">
+                <option value="none">None (QR Attendance Only · 100 pts)</option>
+                <option value="reflection">Reflection Prompt (50% + 50%)</option>
+                <option value="quiz">Multiple-Choice Quiz (50% + 50%)</option>
+              </select>
+            </div>
+
+            <div id="reflectionBox" hidden>
+              <div class="form-group">
+                <label for="semPrompt">Reflection Prompt</label>
+                <textarea id="semPrompt" rows="2" placeholder="Ask students how this seminar connects to their major..."></textarea>
+                <span id="errSemPrompt" class="error-text"></span>
+              </div>
+            </div>
+
+            <div id="quizBox" hidden>
+              <div class="form-group">
+                <label for="semQuestion">Quiz Question</label>
+                <input id="semQuestion" class="input-field" type="text" placeholder="e.g. What is a primary goal of...">
+                <span id="errSemQuestion" class="error-text"></span>
+              </div>
+              <div class="form-group">
+                <label for="semOpt0">Option A</label>
+                <input id="semOpt0" class="input-field" type="text" placeholder="Choice A">
+                <span id="errSemOpt0" class="error-text"></span>
+              </div>
+              <div class="form-group">
+                <label for="semOpt1">Option B</label>
+                <input id="semOpt1" class="input-field" type="text" placeholder="Choice B">
+                <span id="errSemOpt1" class="error-text"></span>
+              </div>
+              <div class="form-group">
+                <label for="semOpt2">Option C</label>
+                <input id="semOpt2" class="input-field" type="text" placeholder="Choice C">
+                <span id="errSemOpt2" class="error-text"></span>
+              </div>
+              <div class="form-group">
+                <label for="semAnswer">Correct Option</label>
+                <select id="semAnswer">
+                  <option value="0">Option A</option>
+                  <option value="1">Option B</option>
+                  <option value="2">Option C</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="semSummary">Short Description</label>
+              <textarea id="semSummary" rows="3" placeholder="What students will learn in this session..."></textarea>
+              <span id="errSemSummary" class="error-text"></span>
+            </div>
+
+            <button type="submit" class="btn btn-orange">Publish Seminar</button>
+          </form>
+        </div>
+
+        <div id="resourceFormTab" class="tab-content">
+          <h2 class="gap-bottom">Share Post-Seminar Material</h2>
+          <div id="resourceMsg"></div>
+          <form id="resourceForm">
+            <div class="form-group">
+              <label for="resSpeaker">Speaker Full Name</label>
+              <input id="resSpeaker" class="input-field" type="text" placeholder="e.g. Dr. Dara Ron">
+              <span id="errResSpeaker" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resRole">Role &amp; Organization</label>
+              <input id="resRole" class="input-field" type="text" placeholder="e.g. Assistant Research Professor · NC State">
+              <span id="errResRole" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resTitle">Seminar Title</label>
+              <input id="resTitle" class="input-field" type="text" list="seminarTitles" placeholder="e.g. AI-Native NextG Wireless Networks">
+              <datalist id="seminarTitles"></datalist>
+              <span id="errResTitle" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resTrack">Track</label>
+              <select id="resTrack">
+                <option value="">-- Choose a track --</option>
+                <option value="Research &amp; AI">Research &amp; AI</option>
+                <option value="Career &amp; Industry">Career &amp; Industry</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+              </select>
+              <span id="errResTrack" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resUrl">Slides / Repo Link (URL)</label>
+              <input id="resUrl" class="input-field" type="text" placeholder="https://...">
+              <span id="errResUrl" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resContact">Speaker Contact (Telegram / Email / LinkedIn)</label>
+              <input id="resContact" class="input-field" type="text" placeholder="e.g. @cadt_cs">
+              <span id="errResContact" class="error-text"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="resBio">Short Note or Speaker Bio (Optional)</label>
+              <textarea id="resBio" rows="3" placeholder="Key takeaways or mentoring note..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-orange">Publish Resource</button>
+          </form>
+        </div>
+      </article>
+
+      <div class="stack-box">
+        <article class="card">
+          <span class="small-text">Credit Policy</span>
+          <h2>Seminar Requirement &amp; Scoring Rules</h2>
+          <div class="tags">
+            <span class="tag tag-orange">Attendance 50% · Present 50 / Late 30</span>
+            <span class="tag tag-blue">Quiz or Reflection 50%</span>
+          </div>
+          <form id="hoursForm">
+            <div class="form-group">
+              <label for="requiredHours">Required Credit Hours (1–60)</label>
+              <div class="btn-row">
+                <input id="requiredHours" class="input-field small-input" type="number" min="1" max="60" value="15">
+                <button type="submit" class="btn btn-orange">Save Requirement</button>
+              </div>
+              <span id="errHours" class="error-text"></span>
+            </div>
+            <div id="hoursMsg"></div>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="row-between">
+            <h2>Published Seminars</h2>
+            <a class="btn btn-white btn-small" href="seminars.html">Student View →</a>
+          </div>
+          <div id="portalSeminars"></div>
+        </article>
+
+        <article class="card">
+          <div class="row-between">
+            <h2>Published Resources</h2>
+            <a class="btn btn-white btn-small" href="seminars.html">Student View →</a>
+          </div>
+          <div id="portalResources"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="qrPopup" class="popup">
+    <div class="popup-box popup-small">
+      <div class="popup-top">
+        <span class="small-text">Seminar Check-In QR</span>
+        <button id="closeQr" type="button" class="btn btn-white btn-small">Close ✕</button>
+      </div>
+      <div id="qrBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>

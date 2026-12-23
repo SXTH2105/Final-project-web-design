@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADT Seminar Hub - FAQ</title>
+  <link rel="icon" type="image/svg+xml" href="img/cadt-seminar-hub-app-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="student-page">
+  <header class="header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">
+        <img src="img/cadt-seminar-hub-horizontal.svg" alt="CADT Seminar Hub logo">
+      </a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu ☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="seminars.html">Seminars</a></li>
+        <li><a href="tracker.html">Credit Tracker</a></li>
+        <li><a href="faq.html" class="active-link">FAQ</a></li>
+        <li id="mobileUserBox" class="mobile-user"></li>
+      </ul>
+      <div id="userBox" class="nav-right"></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <span class="small-text">Credit Rules</span>
+      <h1>Seminar Rules &amp; FAQ</h1>
+      <p class="lead-text">Learn how CADT required hours, QR check-in codes, and quiz/reflection scoring work.</p>
+    </section>
+
+    <section class="three-col">
+      <article class="card">
+        <span class="tag tag-orange">Teacher-Set Target</span>
+        <h2>Required Hours (Default 15)</h2>
+        <p class="muted-text">
+          Your lecturer sets the required seminar hours (default <strong>15 hrs</strong>, range 1–60) in the Teacher Portal, and your Credit Tracker updates automatically.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="tag tag-blue">50 / 50 Scoring</span>
+        <h2>QR Check-In + Activity</h2>
+        <p class="muted-text">
+          Each seminar is scored out of 100: <strong>50% Attendance</strong> (Present 50 / Late 30) and <strong>50% Quiz or Reflection</strong>. Your tracker shows the simple average score.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="tag tag-green">Saved Locally</span>
+        <h2>Stored in Your Browser</h2>
+        <p class="muted-text">
+          Your check-ins, scores, bookmarks, and posted seminars stay saved in your browser using localStorage.
+        </p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-top">
+        <div>
+          <span class="small-text">Student Support</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+      </div>
+
+      <div class="faq-box open">
+        <button type="button" class="faq-btn">
+          <span>Who sets the required seminar credit hours?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Lecturers set the required credit hours (default 15 hours, range 1 to 60) inside the Teacher Portal. Students view it on the Home page and Credit Tracker.
+        </div>
+      </div>
+
+      <div class="faq-box">
+        <button type="button" class="faq-btn">
+          <span>How do QR Check-In and the 50/50 score work?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Lecturers show a mockup QR code and short text code (like CADT-ACET26) in the Teacher Portal. Students enter that code on the Seminars page (or click Fill Demo Code). Present gives 50/50 and Late gives 30/50. Quiz or Reflection gives the other 50 points.
+        </div>
+      </div>
+
+      <div class="faq-box">
+        <button type="button" class="faq-btn">
+          <span>How is the average score calculated?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          We add up the total score (out of 100) for each seminar you attended and divide by the number of attended seminars.
+        </div>
+      </div>
+
+      <div class="faq-box">
+        <button type="button" class="faq-btn">
+          <span>Can I print my seminar credit record?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Yes. Visit the <a href="tracker.html">Credit Tracker</a> page and click Print Credit Summary for a clean printable layout.
+        </div>
+      </div>
+
+      <div class="faq-box">
+        <button type="button" class="faq-btn">
+          <span>Where can I find post-seminar slides and speaker contacts?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Open the <a href="seminars.html">Seminars</a> page and click Details on any session to view speaker info, contact links, and shared resources.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-box">
+      <img class="footer-logo" src="img/cadt-seminar-hub-horizontal-dark.svg" alt="CADT Seminar Hub">
+      <span>&copy; 2026 CADT Seminar Hub</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

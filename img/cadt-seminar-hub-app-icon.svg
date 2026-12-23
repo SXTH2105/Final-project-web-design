@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">CADT Seminar Hub App Icon</title>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#0B192C"/>
+  <g id="symbol" transform="translate(36 41) scale(0.68)">
+    <path fill="#FFFFFF" d="M 210.48 200.48 A 102.5 102.5 0 1 1 102.94 31.68 L 116.28 68.33 A 63.5 63.5 0 1 0 182.90 172.90 Z"/>
+    <path fill="#F26522" d="M 138.00 25.50 A 102.5 102.5 0 0 1 210.48 55.52 L 182.90 83.10 A 63.5 63.5 0 0 0 138.00 64.50 Z"/>
+    <path fill="#F26522" d="M 123.62 93.50 H 153.38 L 187.88 128 L 153.38 162.50 H 123.62 L 158.12 128 Z"/>
+  </g>
+</svg>
